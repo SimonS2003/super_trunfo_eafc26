@@ -241,11 +241,6 @@ button{
   transform:scale(1.1);
 }
 
-/* SALVAR */
-.btn-salvar{
-  background:#22c55e;
-  color:white;
-}
 
 /* SORTEAR */
 
@@ -292,10 +287,4 @@ button{
 /* EFEITO */
 .icone-btn:hover{
   transform:scale(1.08);
-}
-
-/* SALVAR */
-.btn-salvar{
-  background:#22c55e;
-  color:white;
 }
