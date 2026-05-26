@@ -1,0 +1,203 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+  }
+
+  body{
+    background:#0f172a;
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial, Helvetica, sans-serif;
+  }
+
+  .mesa{
+    position:relative;
+    width:900px;
+    height:600px;
+    background:#14532d;
+    border-radius:30px;
+    border:8px solid #3f3f46;
+    box-shadow:0 0 40px rgba(0,0,0,0.5);
+  }
+
+  .centro{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    width:220px;
+    height:220px;
+    border:3px dashed rgba(255,255,255,0.2);
+    border-radius:20px;
+  }
+
+  .jogador{
+    position:absolute;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+  }
+
+  .nome{
+    position:absolute;
+    color:white;
+    font-weight:bold;
+    font-size:18px;
+  }
+
+  .carta{
+    width:90px;
+    height:130px;
+    background:linear-gradient(135deg, #2563eb, #1d4ed8);
+    border-radius:12px;
+    border:4px solid white;
+    position:absolute;
+    transition:1s ease;
+    box-shadow:0 10px 20px rgba(0,0,0,0.4);
+  }
+
+  .carta::before{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    font-size:42px;
+  }
+
+  /* POSIÇÕES DOS JOGADORES */
+
+  .topo{
+    top:20px;
+    left:50%;
+    transform:translateX(-50%);
+  }
+
+  .baixo{
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+  }
+
+  .esquerda{
+    left:20px;
+    top:50%;
+    transform:translateY(-50%);
+  }
+
+  .direita{
+    right:20px;
+    top:50%;
+    transform:translateY(-50%);
+  }
+
+  /* ANIMAÇÕES */
+
+  .topo .carta.animar{
+    transform:translateY(210px) rotate(360deg);
+  }
+
+  .baixo .carta.animar{
+    transform:translateY(-210px) rotate(-360deg);
+  }
+
+  .esquerda .carta.animar{
+    transform:translateX(320px) rotate(360deg);
+  }
+
+  .direita .carta.animar{
+    transform:translateX(-320px) rotate(-360deg);
+  }
+
+  button{
+    position:absolute;
+    bottom:30px;
+    right:30px;
+    padding:14px 24px;
+    border:none;
+    border-radius:12px;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+  }
+
+  button:hover{
+    transform:scale(1.05);
+  }
+
+  .mao-jogador{
+  position:absolute;
+
+  top:20px;
+  left:20px;
+
+  display:flex;
+  gap:15px;
+
+  z-index:10;
+}
+
+.carta-escolha{
+  width:110px;
+  height:150px;
+
+  background:#1e293b;
+
+  border-radius:12px;
+  border:3px solid white;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+  box-shadow:0 10px 20px rgba(0,0,0,0.4);
+}
+
+.carta-escolha:hover{
+  transform:translateY(-10px) scale(1.05);
+  border-color:gold;
+}
+
+.carta-escolha h3{
+  color:white;
+  font-size:16px;
+  margin-bottom:10px;
+}
+
+.overall-escolha{
+  font-size:40px;
+  color:gold;
+  font-weight:bold;
+}
+
+/* carta do jogo */
+.conteudo-carta{
+  width:100%;
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  text-align:center;
+}
+
+.nome-carta{
+  font-size:14px;
+}
+
+.overall-carta{
+  font-size:36px;
+  color:gold;
+  font-weight:bold;
+}
